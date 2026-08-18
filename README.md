@@ -2,18 +2,20 @@
 
 Motor de rol tipo Dungeons & Dragons para Android con 8 agentes de IA que simulan una experiencia de mesa completa.
 
-> **Estado: WIP** — El proyecto está preparado para funcionar con cualquier proveedor de LLM (la API key se configura en la app; la abstracción multi-proveedor está en desarrollo).
+> **Estado: WIP (en desarrollo activo)** — El proyecto está preparado para funcionar con cualquier proveedor de LLM (la API key se configura en la app; la abstracción multi-proveedor está en desarrollo). Las características están implementadas en código pero la app está en fase de pruebas y no existe aún una versión estable. Algunas funcionalidades requieren completarse o validarse en dispositivo real.
 
 ## Características
 
-- **8 Agentes de IA**: Director, Bard, Actor Conductor, Actor Individual, Referee, Cronista, Sculptor, Dramaturgo
-- **Sistema de combate D&D 5e**: Tiradas de dados, iniciativa, HP, AC, spells
-- **Mazmorras procedurales**: Generación automática de salas, enemigos y tesoros
-- **NPCs con memoria**: Los NPCs recuerdan conversaciones y eventos
-- **Sistema de misiones**: Quests con milestones y recompensas
-- **Compañeros**: Recluta NPCs para que te acompañen
-- **Comercio**: Compra y vende ítems con mercaderes
-- **Subida de nivel**: XP, nuevos spells, mejora de stats
+> **Leyenda**: ✅ implementado · ⚠️ implementado pero requiere completar o probar
+
+- ✅ **8 Agentes de IA**: Director, Bard, Actor Conductor, Actor Individual, Referee, Cronista, Sculptor, Dramaturgo
+- ⚠️ **Sistema de combate D&D 5e**: Tiradas de dados, iniciativa, HP, AC; el lanzamiento de hechizos por UI está incompleto
+- ⚠️ **Mazmorras procedurales**: Generación de salas y movimiento listos; sin retorno a salas previas ni conexión con el combate
+- ✅ **NPCs con memoria**: Los NPCs recuerdan conversaciones y eventos
+- ✅ **Sistema de misiones**: Quests con milestones y recompensas
+- ✅ **Compañeros**: Recluta NPCs para que te acompañen
+- ⚠️ **Comercio**: Compra/venta ajusta el oro pero no agrega ni elimina ítems del inventario
+- ⚠️ **Subida de nivel**: XP y progresión implementados; tope en nivel 5
 
 ## Stack Técnico
 
@@ -126,18 +128,46 @@ en la base de datos Room al primer arranque de la app (`SeedHelper`):
 - `assets/game_data/` - catálogo (clases, monstruos, armas, armaduras, hechizos, ítems)
 - `assets/events_catalog.json` - catálogo de eventos aleatorios
 
-## Funcionalidad por Fase
+## Estado del Desarrollo
 
-- [x] Fase 0: Configuración del proyecto + assets
-- [x] Fase 1: Room DB, entities, DAOs, seed, API client
-- [x] Fase 2: 8 agentes IA, tools, prompts
-- [x] Fase 3: Game Engine + managers
-- [x] Fase 4: UI Core (chat, settings, theme, navigation)
-- [x] Fase 5: Character Creator (wizard 5 pasos)
-- [x] Fase 6: Secondary screens (sheet, inventory, companions, quests)
-- [x] Fase 7: Combat UI (HP bars, action buttons, initiative, dice, spell/target selectors)
-- [x] Fase 8: Dungeon UI (mini-mapa, direction buttons)
-- [x] Fase 9: Polish (tema refinado, animaciones, SoundManager, ProGuard, tests)
+> **Leyenda**: ✅ implementado · ⚠️ implementado pero requiere completar o probar
+
+- [x] ✅ Fase 0: Configuración del proyecto + assets
+- [x] ✅ Fase 1: Room DB, entities, DAOs, seed, API client
+- [x] ✅ Fase 2: 8 agentes IA, tools, prompts
+- [x] ✅ Fase 3: Game Engine + managers
+- [x] ✅ Fase 4: UI Core (chat, settings, theme, navigation)
+- [x] ✅ Fase 5: Character Creator (wizard 5 pasos)
+- [x] ✅ Fase 6: Secondary screens (sheet, inventory, companions, quests)
+- [ ] ⚠️ Fase 7: Combat UI (HP bars, action buttons, initiative, dice, selectors) — flujo de hechizos pendiente
+- [ ] ⚠️ Fase 8: Dungeon UI (mini-mapa, direction buttons) — loop de salas y combate pendiente
+- [ ] ⚠️ Fase 9: Polish (tema refinado, animaciones, SoundManager, ProGuard, tests) — sonidos y fuentes pendientes
+
+## Limitaciones Conocidas / WIP
+
+Estado verificado sobre el código actual:
+
+- **Lanzamiento de hechizos por UI**: al elegir un hechizo se abre el selector de objetivo, pero la acción resuelve siempre como ataque genérico; el hechizo elegido no se aplica.
+- **Comercio**: comprar resta oro y vender lo suma, pero el inventario nunca se actualiza.
+- **Eventos aleatorios inertes**: `EventManager` carga `events_catalog.json` pero el chequeo de eventos no lo utiliza.
+- **Deltas no persistidos**: `DeltaRepository` está inyectado en el motor, pero los cambios incrementales no se guardan en base de datos.
+- **Mazmorras**: cada movimiento genera una sala nueva; no hay retorno a salas previas y los estados derrotada/explotada/saqueada nunca se actualizan.
+- **Combate en mazmorra desconectado**: ganar un combate dentro de una mazmorra no marca la sala como derrotada.
+- **Sonidos**: `SoundManager` es un no-op hasta que existan los archivos MP3 en `res/raw/`.
+- **Fuentes Cinzel**: no incluidas; se usa `FontFamily.Serif` como fallback (ver sección Opcional).
+- **Nivel máximo 5**: los umbrales de XP solo cubren los niveles 1-5.
+- **Campaña única**: solo se incluye `sunless_citadel` y el usuario `"default_player"` está hardcodeado.
+- **Pruebas en dispositivo real**: pendientes de validar los flujos completos (combate, diálogo, mazmorras).
+
+## Próximos Pasos
+
+- Completar el lanzamiento de hechizos por la interfaz de combate.
+- Conectar el comercio con el inventario (agregar/quitar ítems).
+- Activar el catálogo de eventos aleatorios en `EventManager`.
+- Persistir los deltas de estado en la base de datos.
+- Completar el loop de mazmorras (retorno a salas, estado derrotada/saqueada) e integrar el combate.
+- Agregar fuentes Cinzel y efectos de sonido.
+- Probar los flujos completos en emulador y dispositivo real.
 
 ## Opcional (no incluido por defecto)
 
@@ -154,17 +184,11 @@ Para activar los efectos de sonido, coloca archivos MP3 en `app/src/main/res/raw
 
 Después actualiza `SoundManager.kt` para llamar `soundPool.load(context, R.raw.xxx, 1)`.
 
-## Prototipo de Referencia
-
-La lógica original vive en `../remake/` (Python). Cada módulo Kotlin tiene
-un equivalente Python documentado en `docs/PHASE_*.md`.
-
 ## Licencia
 
 MIT License
 
 ## Créditos
 
-- Prototipo Python: `../remake/`
 - API de IA: proveedor de LLM configurable por el usuario
 - Iconos: Material Icons Extended
