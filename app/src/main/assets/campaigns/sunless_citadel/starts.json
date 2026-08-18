@@ -1,0 +1,38 @@
+[
+  {
+    "id": "START_01",
+    "title": "La Caravana Interrumpida",
+    "location_id": "LOC_EXT_001",
+    "time_of_day": "Atardecer",
+    "weather": "Cielo despejado pero aire gelido",
+    "initial_context": "El jugador llega escoltando una carreta de suministros para Kerowyn Hucrele.",
+    "inciting_incident": "Una mujer (Kerowyn) esta discutiendo con el alcalde en la puerta principal.",
+    "narrative_goal": "Establecer la desesperacion de Kerowyn y la incapacidad del alcalde para actuar.",
+    "starting_npc": "Mayor Vurnor Leng",
+    "opening_line": "Bienvenidos a Oakhurst! Por favor, descarguen rapido. No queremos extranos merodeando despues de que se ponga el sol."
+  },
+  {
+    "id": "START_02",
+    "title": "Refugio en el Jabali",
+    "location_id": "main_city",
+    "time_of_day": "Noche",
+    "weather": "Lluvia persistente y fria",
+    "initial_context": "El jugador ya esta sentado en la taberna. El ambiente es inusualmente silencioso.",
+    "inciting_incident": "Garon, el tabernero, se acerca al jugador mientras limpia un tarro.",
+    "narrative_goal": "Presentar a Kerowyn Hucrele y el misterio de los hijos desaparecidos de forma organica.",
+    "starting_npc": "Garon",
+    "opening_line": "Es una noche terrible para estar fuera, viajero. Por suerte, aqui dentro el unico peligro es el sabor de mi guiso de ayer."
+  },
+  {
+    "id": "START_03",
+    "title": "El Encuentro en la Grieta",
+    "location_id": "LOC_EXT_007",
+    "time_of_day": "Amanecer",
+    "weather": "Niebla densa y humeda",
+    "initial_context": "El jugador ha escuchado rumores y ya se encuentra contemplando la Grieta.",
+    "inciting_incident": "Un guardia del pueblo corre hacia el jugador gritando que han visto figuras vegetales.",
+    "narrative_goal": "Lanzar al jugador directamente a la accion y presentar la amenaza.",
+    "starting_npc": "Pueblo Guard",
+    "opening_line": "Tu! El de las armas! Por los dioses, dime que no eres otro buscador de tesoros y que sabes usar ese acero!"
+  }
+]

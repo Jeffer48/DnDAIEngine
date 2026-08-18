@@ -1,0 +1,87 @@
+[
+  {
+    "id": "bardo",
+    "name": "Bardo",
+    "hit_dice": "1d8",
+    "primary_ability": "charisma",
+    "spellcasting": true,
+    "level_1_hp": "8+CON",
+    "progression": {
+      "1": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 2},
+        "spells_learned": ["vicious_mockery", "cure_wounds", "light"]
+      },
+      "2": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 3},
+        "spells_learned": ["sleep"]
+      },
+      "3": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 4, "2": 2},
+        "spells_learned": ["suggestion"]
+      },
+      "4": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 4, "2": 3},
+        "ability_increase": "+2"
+      },
+      "5": {
+        "proficiency_bonus": 3,
+        "spell_slots": {"1": 4, "2": 3, "3": 2},
+        "spells_learned": ["fear"]
+      }
+    }
+  },
+  {
+    "id": "guerrero",
+    "name": "Guerrero",
+    "hit_dice": "1d10",
+    "primary_ability": "strength",
+    "spellcasting": false,
+    "level_1_hp": "10+CON",
+    "progression": {
+      "1": {"proficiency_bonus": 2},
+      "2": {"proficiency_bonus": 2},
+      "3": {"proficiency_bonus": 2},
+      "4": {"proficiency_bonus": 2, "ability_increase": "+2"},
+      "5": {"proficiency_bonus": 3}
+    }
+  },
+  {
+    "id": "mago",
+    "name": "Mago",
+    "hit_dice": "1d6",
+    "primary_ability": "intelligence",
+    "spellcasting": true,
+    "level_1_hp": "6+CON",
+    "progression": {
+      "1": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 2},
+        "spells_learned": ["fire_bolt", "magic_missile", "shield"]
+      },
+      "2": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 3},
+        "spells_learned": ["burning_hands"]
+      },
+      "3": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 4, "2": 2},
+        "spells_learned": ["invisibility"]
+      },
+      "4": {
+        "proficiency_bonus": 2,
+        "spell_slots": {"1": 4, "2": 3},
+        "ability_increase": "+2"
+      },
+      "5": {
+        "proficiency_bonus": 3,
+        "spell_slots": {"1": 4, "2": 3, "3": 2},
+        "spells_learned": ["fireball"]
+      }
+    }
+  }
+]

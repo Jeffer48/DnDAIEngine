@@ -1,0 +1,100 @@
+{
+  "main_city": {
+    "id": "main_city",
+    "name": "Oakhurst",
+    "type": "village",
+    "description": "Un pequeno pueblo agricola en las afueras de la Grieta.",
+    "population": 234,
+    "demographics": {"humans": 60, "halflings": 25, "dwarves": 10, "other": 5},
+    "government_type": "Alcalde electo",
+    "main_conflict": "Desaparicion de los hijos de Hucrele en la Ciudadela Solar",
+    "points_of_interest": [
+      {"id": "POI_TAVERN", "name": "The Ol Boar Inn", "type": "tavern"},
+      {"id": "POI_MARKET", "name": "Village Market", "type": "market"},
+      {"id": "POI_TEMPLE", "name": "Temple of Corellon", "type": "temple"},
+      {"id": "POI_SMITH", "name": "Elmos Forge", "type": "smithy"},
+      {"id": "POI_STORE", "name": "Hucreles General Store", "type": "shop"},
+      {"id": "POI_MAYOR", "name": "Mayors Office", "type": "government"}
+    ],
+    "environment_atmosphere": "Tensa calma, sospechoso, aislado"
+  },
+  "locations": [
+    {
+      "id": "LOC_EXT_001",
+      "name": "The Old Road",
+      "cardinal_direction": "North",
+      "travel_time_walking": "1 hour",
+      "danger_level": "Low",
+      "description": "Una ruta de comercio fragmentada flanqueada por muros de piedra derruidos.",
+      "encounters_pool": ["Bandits", "Giant Rats", "Goblin Scouts"],
+      "related_quests": ["MQ_001", "SQ_001"],
+      "terrain": "Broken pavement / Overgrown forest"
+    },
+    {
+      "id": "LOC_EXT_002",
+      "name": "The Ashen Rift",
+      "cardinal_direction": "North",
+      "travel_time_walking": "3 hours",
+      "danger_level": "Medium",
+      "description": "Una fractura masiva en la meseta. El aire es notablemente mas frio aqui.",
+      "encounters_pool": ["Giant Bats", "Stirges", "Small Monstrosities"],
+      "related_quests": ["MQ_001", "SQ_002"],
+      "terrain": "Rocky / Vertical / Slippery"
+    },
+    {
+      "id": "LOC_EXT_003",
+      "name": "The Sunless Citadel",
+      "cardinal_direction": "North (Subterranean)",
+      "travel_time_walking": "4 hours",
+      "danger_level": "High",
+      "description": "Una fortaleza antigua hundida. Oscuridad total. El silencio es opresivo.",
+      "encounters_pool": ["Goblins", "Kobolds", "Twig Blights", "Skeletons"],
+      "related_quests": ["MQ_001"],
+      "terrain": "Dungeon / Ancient Masonry"
+    },
+    {
+      "id": "LOC_EXT_004",
+      "name": "Stonehill Thicket",
+      "cardinal_direction": "East",
+      "travel_time_walking": "45 minutes",
+      "danger_level": "Medium",
+      "description": "Un bosque de arbustos espinosos tan densos que bloquean la luz del sol.",
+      "encounters_pool": ["Wild Boars", "Giant Spiders", "Blight Weeds"],
+      "related_quests": ["SQ_001", "SQ_002"],
+      "terrain": "Dense Briars / Difficult Terrain"
+    },
+    {
+      "id": "LOC_EXT_005",
+      "name": "The Standing Stones",
+      "cardinal_direction": "Southwest",
+      "travel_time_walking": "1.5 hours",
+      "danger_level": "Medium",
+      "description": "Un circulo de menhires en una colina calva. Las piedras vibran ligeramente durante la noche.",
+      "encounters_pool": ["Goblin Ritualists", "Wolves", "Will-o-Wisps"],
+      "related_quests": ["SQ_002"],
+      "terrain": "Grassy Hill / Exposed"
+    },
+    {
+      "id": "LOC_EXT_006",
+      "name": "The River Ash",
+      "cardinal_direction": "West",
+      "travel_time_walking": "2 hours",
+      "danger_level": "Low",
+      "description": "Un rio de aguas rapidas y grises que fluye hacia el sur.",
+      "encounters_pool": ["Mud Mephits", "Giant Frogs"],
+      "related_quests": [],
+      "terrain": "Riverbank / Sandy"
+    },
+    {
+      "id": "LOC_EXT_007",
+      "name": "The Rift Viewpoint",
+      "cardinal_direction": "North",
+      "travel_time_walking": "3 hours",
+      "danger_level": "Low/Medium",
+      "description": "Un saliente natural de roca solida con vista panoramica de la Grieta.",
+      "encounters_pool": ["Twig Blights", "Giant Rats", "Stirges"],
+      "related_quests": ["MQ_001"],
+      "terrain": "High altitude / Rocky edge / Foggy"
+    }
+  ]
+}

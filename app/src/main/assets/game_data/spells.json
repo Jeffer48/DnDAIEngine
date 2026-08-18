@@ -1,0 +1,233 @@
+[
+  {
+    "id": "vicious_mockery",
+    "name": "Burla Danina",
+    "level": 0,
+    "school": "enchantment",
+    "damage": "1d4",
+    "type": "spell_attack",
+    "range": "near",
+    "save": "WIS",
+    "classes": ["bard"]
+  },
+  {
+    "id": "light",
+    "name": "Luz",
+    "level": 0,
+    "school": "evocation",
+    "damage": "0",
+    "type": "utility",
+    "range": "close",
+    "save": null,
+    "classes": ["bard", "cleric", "wizard"]
+  },
+  {
+    "id": "fire_bolt",
+    "name": "Descarga de Fuego",
+    "level": 0,
+    "school": "evocation",
+    "damage": "1d10",
+    "type": "spell_attack",
+    "range": "far",
+    "save": null,
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "ray_of_frost",
+    "name": "Rayo de Escarcha",
+    "level": 0,
+    "school": "evocation",
+    "damage": "1d8",
+    "type": "spell_attack",
+    "range": "near",
+    "save": null,
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "sacred_flame",
+    "name": "Llama Sagrada",
+    "level": 0,
+    "school": "evocation",
+    "damage": "1d8",
+    "type": "area",
+    "range": "near",
+    "save": "DEX",
+    "classes": ["cleric"]
+  },
+  {
+    "id": "chill_touch",
+    "name": "Toque Helado",
+    "level": 0,
+    "school": "necromancy",
+    "damage": "1d8",
+    "type": "spell_attack",
+    "range": "far",
+    "save": null,
+    "classes": ["wizard", "sorcerer", "warlock"]
+  },
+  {
+    "id": "magic_missile",
+    "name": "Proyectil Magico",
+    "level": 1,
+    "school": "evocation",
+    "damage": "3d4+3",
+    "type": "auto_hit",
+    "range": "far",
+    "save": null,
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "inflict_wounds",
+    "name": "Infligir Heridas",
+    "level": 1,
+    "school": "necromancy",
+    "damage": "3d10",
+    "type": "spell_attack",
+    "range": "close",
+    "save": null,
+    "classes": ["cleric"]
+  },
+  {
+    "id": "burning_hands",
+    "name": "Manos Ardientes",
+    "level": 1,
+    "school": "evocation",
+    "damage": "3d6",
+    "type": "area",
+    "range": "close",
+    "save": "DEX",
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "cure_wounds",
+    "name": "Curar Heridas",
+    "level": 1,
+    "school": "evocation",
+    "damage": "1d8+3",
+    "type": "heal",
+    "range": "close",
+    "save": null,
+    "classes": ["cleric", "bard", "druid"]
+  },
+  {
+    "id": "shield",
+    "name": "Escudo",
+    "level": 1,
+    "school": "abjuration",
+    "damage": "0",
+    "type": "utility",
+    "range": "self",
+    "save": null,
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "thunderwave",
+    "name": "Onda Atronadora",
+    "level": 1,
+    "school": "evocation",
+    "damage": "2d8",
+    "type": "area",
+    "range": "close",
+    "save": "CON",
+    "classes": ["bard", "druid", "sorcerer", "wizard"]
+  },
+  {
+    "id": "guiding_bolt",
+    "name": "Rayo Guia",
+    "level": 1,
+    "school": "evocation",
+    "damage": "4d6",
+    "type": "spell_attack",
+    "range": "far",
+    "save": null,
+    "classes": ["cleric"]
+  },
+  {
+    "id": "sleep",
+    "name": "Dormir",
+    "level": 1,
+    "school": "enchantment",
+    "damage": "0",
+    "type": "utility",
+    "range": "far",
+    "save": null,
+    "classes": ["bard", "sorcerer", "wizard"]
+  },
+  {
+    "id": "acid_splash",
+    "name": "Salpicadura Acida",
+    "level": 0,
+    "school": "conjuration",
+    "damage": "1d6",
+    "type": "area",
+    "range": "near",
+    "save": "DEX",
+    "classes": ["wizard", "sorcerer"]
+  },
+  {
+    "id": "eldritch_blast",
+    "name": "Descarga Sobrenatural",
+    "level": 0,
+    "school": "evocation",
+    "damage": "1d10",
+    "type": "spell_attack",
+    "range": "far",
+    "save": null,
+    "classes": ["warlock"]
+  },
+  {
+    "id": "bless",
+    "name": "Bendicion",
+    "level": 1,
+    "school": "enchantment",
+    "damage": "0",
+    "type": "utility",
+    "range": "near",
+    "save": null,
+    "classes": ["cleric", "paladin"]
+  },
+  {
+    "id": "suggestion",
+    "name": "Sugestion",
+    "level": 2,
+    "school": "enchantment",
+    "damage": "0",
+    "type": "utility",
+    "range": "near",
+    "save": null,
+    "classes": ["bard", "wizard", "sorcerer"]
+  },
+  {
+    "id": "invisibility",
+    "name": "Invisibilidad",
+    "level": 2,
+    "school": "illusion",
+    "damage": "0",
+    "type": "utility",
+    "range": "close",
+    "save": null,
+    "classes": ["bard", "wizard", "sorcerer"]
+  },
+  {
+    "id": "fear",
+    "name": "Miedo",
+    "level": 3,
+    "school": "illusion",
+    "damage": "0",
+    "type": "utility",
+    "range": "near",
+    "save": null,
+    "classes": ["bard", "wizard", "warlock"]
+  },
+  {
+    "id": "fireball",
+    "name": "Bola de Fuego",
+    "level": 3,
+    "school": "evocation",
+    "damage": "8d6",
+    "type": "area",
+    "range": "far",
+    "save": "DEX",
+    "classes": ["wizard", "sorcerer"]
+  }
+]

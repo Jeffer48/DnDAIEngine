@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dagger",
+    "name": "Daga",
+    "damage": "1d4",
+    "type": "melee",
+    "properties": ["finesse", "light", "thrown"],
+    "cost_gp": 2
+  },
+  {
+    "id": "shortsword",
+    "name": "Espada Corta",
+    "damage": "1d6",
+    "type": "melee",
+    "properties": ["finesse", "light"],
+    "cost_gp": 10
+  },
+  {
+    "id": "longsword",
+    "name": "Espada Larga",
+    "damage": "1d8",
+    "type": "melee",
+    "properties": ["versatile_1d10"],
+    "cost_gp": 15
+  },
+  {
+    "id": "greatsword",
+    "name": "Espadon",
+    "damage": "2d6",
+    "type": "melee",
+    "properties": ["heavy", "two_handed"],
+    "cost_gp": 50
+  },
+  {
+    "id": "rapier",
+    "name": "Estoque",
+    "damage": "1d8",
+    "type": "melee",
+    "properties": ["finesse"],
+    "cost_gp": 25
+  },
+  {
+    "id": "mace",
+    "name": "Maza",
+    "damage": "1d6",
+    "type": "melee",
+    "properties": [],
+    "cost_gp": 5
+  },
+  {
+    "id": "warhammer",
+    "name": "Martillo de Guerra",
+    "damage": "1d8",
+    "type": "melee",
+    "properties": ["versatile_1d10"],
+    "cost_gp": 15
+  },
+  {
+    "id": "battleaxe",
+    "name": "Hacha de Batalla",
+    "damage": "1d8",
+    "type": "melee",
+    "properties": ["versatile_1d10"],
+    "cost_gp": 10
+  },
+  {
+    "id": "quarterstaff",
+    "name": "Baston de Combate",
+    "damage": "1d6",
+    "type": "melee",
+    "properties": ["versatile_1d8"],
+    "cost_gp": 2
+  },
+  {
+    "id": "shortbow",
+    "name": "Arco Corto",
+    "damage": "1d6",
+    "type": "ranged",
+    "properties": ["two_handed", "ammunition"],
+    "cost_gp": 25
+  },
+  {
+    "id": "longbow",
+    "name": "Arco Largo",
+    "damage": "1d8",
+    "type": "ranged",
+    "properties": ["heavy", "two_handed", "ammunition"],
+    "cost_gp": 50
+  },
+  {
+    "id": "light_crossbow",
+    "name": "Ballesta Ligera",
+    "damage": "1d8",
+    "type": "ranged",
+    "properties": ["two_handed", "ammunition", "loading"],
+    "cost_gp": 25
+  },
+  {
+    "id": "handaxe",
+    "name": "Hacha de Mano",
+    "damage": "1d6",
+    "type": "melee",
+    "properties": ["light", "thrown"],
+    "cost_gp": 5
+  },
+  {
+    "id": "spear",
+    "name": "Lanza",
+    "damage": "1d6",
+    "type": "melee",
+    "properties": ["thrown", "versatile_1d8"],
+    "cost_gp": 1
+  },
+  {
+    "id": "club",
+    "name": "Garrote",
+    "damage": "1d4",
+    "type": "melee",
+    "properties": ["light"],
+    "cost_gp": 1
+  }
+]

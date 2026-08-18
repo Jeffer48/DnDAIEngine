@@ -1,0 +1,19 @@
+{
+  "main_quest_detail": {
+    "id": "MQ_001",
+    "title": "El Rescate de los Hucrele y el Misterio del Fruto",
+    "arc_phase": "Act 1: Discovery",
+    "type": "main_quest",
+    "description": "Los hijos de Kerowyn Hucrele desaparecieron en la Ciudadela Solar. La mision es encontrarlos.",
+    "involved_npcs": [
+      {"npc_id": "npc_003", "intel": "Mis hijos no eran tontos. Llevaban equipo de calidad y un mapa antiguo.", "secret": "Sospecha que alguien en el pueblo les dio informacion falsa."},
+      {"npc_id": "npc_002", "intel": "Talgen menciono que vio a un hombre con tunica de hojas caminando cerca de la Grieta.", "secret": "Garon vio a los goblins entregar una bolsa de oro al hombre de tunica."},
+      {"npc_id": "npc_004", "intel": "El Fruto del Verano es antinatural. Cura el cuerpo, pero siembra algo oscuro en el alma.", "secret": "Las semillas del fruto blanco pueden crear Vides Vivientes."}
+    ],
+    "milestones": [
+      {"id": "MS_01", "location": "The Old Road", "description": "Encontrar huellas de combate con el blason de los Hucrele.", "clue": "Un rastro de sangre verdosa y espesa."},
+      {"id": "MS_02", "location": "The Ashen Rift", "description": "Una cuerda de canamo nueva atada a un pilar de piedra.", "clue": "La cuerda fue cortada deliberadamente desde abajo."}
+    ],
+    "fail_conditions": ["Si tardan mas de 10 dias, uno de los hermanos sera transformado en Suplicante de la Vid."]
+  }
+}

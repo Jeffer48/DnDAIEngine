@@ -1,0 +1,66 @@
+[
+  {
+    "id": "padded",
+    "name": "Armadura Acolchada",
+    "ac": 11,
+    "type": "light",
+    "stealth_disadvantage": true,
+    "cost_gp": 5
+  },
+  {
+    "id": "leather",
+    "name": "Armadura de Cuero",
+    "ac": 11,
+    "type": "light",
+    "stealth_disadvantage": false,
+    "cost_gp": 10
+  },
+  {
+    "id": "studded_leather",
+    "name": "Cuero Tachonado",
+    "ac": 12,
+    "type": "light",
+    "stealth_disadvantage": false,
+    "cost_gp": 45
+  },
+  {
+    "id": "hide",
+    "name": "Pieles",
+    "ac": 12,
+    "type": "medium",
+    "stealth_disadvantage": false,
+    "cost_gp": 10
+  },
+  {
+    "id": "chain_shirt",
+    "name": "Cota de Malla Ligera",
+    "ac": 13,
+    "type": "medium",
+    "stealth_disadvantage": false,
+    "cost_gp": 50
+  },
+  {
+    "id": "scale_mail",
+    "name": "Cota de Escamas",
+    "ac": 14,
+    "type": "medium",
+    "stealth_disadvantage": true,
+    "cost_gp": 50
+  },
+  {
+    "id": "chain_mail",
+    "name": "Cota de Malla",
+    "ac": 16,
+    "type": "heavy",
+    "stealth_disadvantage": true,
+    "cost_gp": 75
+  },
+  {
+    "id": "plate",
+    "name": "Armadura de Placas",
+    "ac": 18,
+    "type": "heavy",
+    "stealth_disadvantage": true,
+    "cost_gp": 1500
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "combat": [
+    {
+      "id": "bandit_ambush",
+      "name": "Emboscada de bandidos",
+      "type": "combat",
+      "weight": 3,
+      "locations": ["road", "forest", "mountain"],
+      "time": ["night", "dusk"],
+      "distance_min": 1,
+      "variations": [
+        {"npcs": [{"type": "bandido", "count": [2, 4]}], "difficulty": "easy"},
+        {"npcs": [{"type": "bandido", "count": [3, 6]}, {"type": "arquero", "count": [1, 2]}], "difficulty": "medium"}
+      ]
+    },
+    {
+      "id": "wolf_pack",
+      "name": "Manada de lobos",
+      "type": "combat",
+      "weight": 2,
+      "locations": ["forest", "mountain", "plains"],
+      "time": ["night", "dawn"],
+      "distance_min": 1,
+      "variations": [
+        {"npcs": [{"type": "lobo", "count": [2, 3]}], "difficulty": "easy"}
+      ]
+    }
+  ],
+  "terrain": [
+    {
+      "id": "river_crossing",
+      "name": "Rio caudaloso",
+      "type": "terrain",
+      "weight": 4,
+      "locations": ["road", "forest", "plains"],
+      "distance_min": 1,
+      "skill_check": {"ability": "athletics", "dc": [10, 15]}
+    },
+    {
+      "id": "rocky_cliff",
+      "name": "Acantilado rocoso",
+      "type": "terrain",
+      "weight": 2,
+      "locations": ["mountain", "cliff"],
+      "distance_min": 1,
+      "skill_check": {"ability": "athletics", "dc": [12, 16]}
+    }
+  ],
+  "npc_encounter": [
+    {
+      "id": "wounded_traveler",
+      "name": "Viajero herido",
+      "type": "npc_encounter",
+      "weight": 3,
+      "locations": ["road", "forest", "mountain"],
+      "distance_min": 1,
+      "requires_sculptor": true,
+      "context": "viajero herido pidiendo ayuda"
+    }
+  ],
+  "city": [
+    {
+      "id": "market_fight",
+      "name": "Pelea en el mercado",
+      "type": "city",
+      "weight": 2,
+      "locations": ["city"],
+      "requires_sculptor": true,
+      "context": "dos comerciantes peleando"
+    }
+  ],
+  "ambient": [
+    {
+      "id": "storm_approaching",
+      "name": "Tormenta acercandose",
+      "type": "ambient",
+      "weight": 4,
+      "locations": ["road", "forest", "mountain", "plains"],
+      "distance_min": 0,
+      "state_change": {"weather": "storm", "visibility": "low"}
+    }
+  ],
+  "discovery": [
+    {
+      "id": "hidden_cave",
+      "name": "Cueva oculta",
+      "type": "discovery",
+      "weight": 2,
+      "locations": ["mountain", "forest", "cliff"],
+      "distance_min": 2,
+      "optional": true,
+      "context": "entrada parcialmente oculta"
+    }
+  ]
+}

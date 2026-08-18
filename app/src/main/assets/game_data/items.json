@@ -1,0 +1,82 @@
+[
+  {
+    "id": "potion_healing",
+    "name": "Pocion de Curacion",
+    "type": "potion",
+    "effect": "heal_2d4+2",
+    "rarity": "common",
+    "cost_gp": 50
+  },
+  {
+    "id": "potion_greater_healing",
+    "name": "Pocion de Curacion Mayor",
+    "type": "potion",
+    "effect": "heal_4d4+4",
+    "rarity": "uncommon",
+    "cost_gp": 150
+  },
+  {
+    "id": "antidote",
+    "name": "Antidoto",
+    "type": "potion",
+    "effect": "cure_poison",
+    "rarity": "common",
+    "cost_gp": 25
+  },
+  {
+    "id": "alchemist_fire",
+    "name": "Fuego de Alquimista",
+    "type": "bomb",
+    "effect": "damage_1d4_fire_burn",
+    "rarity": "common",
+    "cost_gp": 50
+  },
+  {
+    "id": "smoke_bomb",
+    "name": "Bomba de Humo",
+    "type": "bomb",
+    "effect": "obscure_area",
+    "rarity": "common",
+    "cost_gp": 30
+  },
+  {
+    "id": "scroll_lv1",
+    "name": "Pergamino de Hechizo (Nivel 1)",
+    "type": "scroll",
+    "effect": "cast_lv1",
+    "rarity": "common",
+    "cost_gp": 60
+  },
+  {
+    "id": "whetstone",
+    "name": "Piedra de Afilar",
+    "type": "tool",
+    "effect": "weapon_plus1_damage_1combat",
+    "rarity": "common",
+    "cost_gp": 10
+  },
+  {
+    "id": "bandage",
+    "name": "Vendaje",
+    "type": "tool",
+    "effect": "heal_1d4",
+    "rarity": "common",
+    "cost_gp": 5
+  },
+  {
+    "id": "basic_poison",
+    "name": "Veneno Basico",
+    "type": "poison",
+    "effect": "damage_1d4_poison_save_CON",
+    "rarity": "common",
+    "cost_gp": 100
+  },
+  {
+    "id": "oil_of_fire",
+    "name": "Aceite de Fuego",
+    "type": "oil",
+    "effect": "damage_5_fire_area",
+    "rarity": "common",
+    "cost_gp": 20
+  }
+]
